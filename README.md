@@ -2,6 +2,8 @@
 
 Aspiring software developer. I build open-source tools for local workflows, browser workspaces, desktop libraries, and small utilities that solve annoying everyday problems.
 
+Portfolio: [ikai-huang.vercel.app](https://ikai-huang.vercel.app)
+
 ## Open-source work
 
 - [Locus](https://github.com/kaihuang1425/locus) (Not published yet): a Chromium new-tab workspace for saved tabs, notes, todos, reminders, and small personal trackers. No server, no account, no host permissions.
