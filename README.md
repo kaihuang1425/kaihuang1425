@@ -1,16 +1,142 @@
-# I-Kai Huang
+<a href="https://ikai-huang.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="I-Kai Huang. CS undergrad at UCL. I build things at hackathons. Twice in first place." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-Aspiring software developer. I build open-source tools for local workflows, browser workspaces, desktop libraries, and small utilities that solve annoying everyday problems.
+<p align="center">
+  <a href="#wins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-wins-dark.svg"><img alt="Wins" src="assets/nav-wins-light.svg" height="40"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark.svg"><img alt="Projects" src="assets/nav-projects-light.svg" height="40"></picture></a>
+  <a href="#community"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-community-dark.svg"><img alt="Community" src="assets/nav-community-light.svg" height="40"></picture></a>
+  <a href="#say-hi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-say-hi-dark.svg"><img alt="Say hi" src="assets/nav-say-hi-light.svg" height="40"></picture></a>
+</p>
 
-Portfolio: [ikai-huang.vercel.app](https://ikai-huang.vercel.app)
+<p align="center">
+  I build things people can try in a minute.<br>
+  Lately that means AI agents for hard problems in health and finance. Also fun tech with friends at UCL.
+</p>
 
-## Open-source work
+<br>
 
-- [Locus](https://github.com/kaihuang1425/locus) (Not published yet): a Chromium new-tab workspace for saved tabs, notes, todos, reminders, and small personal trackers. No server, no account, no host permissions.
-- [TeaStash](https://github.com/kaihuang1425/teastash): a mobile-first PWA for tracking tea inventory, usage logs, expiry reminders, offline data, and optional Supabase sync.
-- [Game Library Manager](https://github.com/kaihuang1425/Game-Library-Manager): a Windows desktop app for scanning game shortcuts, organizing collections, tracking versions, and finding broken entries.
-- [Extract with Passwords Extended](https://github.com/kaihuang1425/extract-with-passwords-extended): a PowerShell and WPF archive workflow for batch password lists, Explorer actions, nested archives, and multi-engine fallback.
-- [ForumForge](https://github.com/kaihuang1425/ForumForge): browser tools for cleaner forum reading, local notes, saved comments, and custom adapters for older forum software.
-- [Local Gallery Viewer](https://github.com/kaihuang1425/LocalGalleryViewer): a static HTML, CSS, and JavaScript gallery for browsing local image and video folders without uploads or dependencies.
-- [Hoshii](https://github.com/kaihuang1425/Hoshii): a Tauri, Rust, and React desktop gallery for large media collections on external drives, with SQLite metadata and drive-aware scanning.
-- [BrewFluent](https://github.com/kaihuang1425/brewfluent): a React prototype for workplace English tone practice, drills, roleplay, and spaced review.
+## Wins
+
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://trial-match-ebon.vercel.app/"><img src="assets/win-trialmatch.webp" alt="Trial Match landing page. 95% of patients are willing to join trials. Yet few ever hear about them."></a>
+    </td>
+    <td valign="middle">
+      <h3>Trial Match</h3>
+      🏆 <b>1st place, Biotech track</b><br>
+      <sub>AgentVerse 2026, UCL AI Society’s flagship hackathon</sub>
+      <p>Most patients would join a clinical trial. Few are ever asked. Trial Match reads a patient’s record and finds the trials they qualify for. A research nurse checks every match.</p>
+      <a href="https://trial-match-ebon.vercel.app/app/"><b>Try the demo →</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/kaihuang1425/trialmatch">See the code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://keystone-fincrime-app.vercel.app"><img src="assets/win-keystone.webp" alt="Keystone landing page. Open an alert. The decision and its evidence are already there."></a>
+    </td>
+    <td valign="middle">
+      <h3>Keystone</h3>
+      🏆 <b>1st place overall and 1st in Track 1</b><br>
+      <sub>Grok Bot Financial Crime Hackathon, London</sub>
+      <p>Banks flag thousands of payments as possible fraud. A person has to review every one. Keystone reads the case and proposes a decision with the evidence beside it. The analyst confirms it.</p>
+      <a href="https://keystone-fincrime-app.vercel.app"><b>Open the alert queue →</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/kaihuang1425/keystone-fincrime">See the code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://ucluster-too-qualifier.vercel.app"><img src="assets/win-ciuk.webp" alt="UCLuster Too title slide. CIUK Cluster Challenge 2026."></a>
+    </td>
+    <td valign="middle">
+      <h3>UCLuster Too</h3>
+      🥉 <b>3rd nationally</b><br>
+      <sub>CIUK Cluster Challenge 2026</sub>
+      <p>A national supercomputing contest for student teams. Four of us from UCL made scientific code run faster and use less energy on real supercomputers.</p>
+      <a href="https://ucluster-too-qualifier.vercel.app"><b>See our talk →</b></a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://open-campus-3d.vercel.app"><img src="assets/proj-opencampus.webp" alt="Open Campus loading screen. A map of UCL's Bloomsbury campus."></a>
+      <h3>Open Campus</h3>
+      Walk UCL’s Bloomsbury campus in your browser. Jeremy Bentham shows you around.<br><br>
+      <a href="https://open-campus-3d.vercel.app"><b>Take the tour →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://exitus-ochre.vercel.app"><img src="assets/proj-exitus.webp" alt="EXITUS landing page. 3 minutes or less to escape a house fire."></a>
+      <h3>EXITUS</h3>
+      Drop in a floor plan and watch a fire evacuation play out. Move the fire or change a door, then run it again.<br><sub>Built for Kiroween 2026</sub><br><br>
+      <a href="https://exitus-ochre.vercel.app/app.html"><b>Run a drill →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kaihuang1425/claude-aura"><img src="assets/proj-aura.webp" alt="Claude Aura. The Claude website restyled with an ink-wash theme and real tabs."></a>
+      <h3>Claude Aura</h3>
+      Turns the Claude website into your own workspace with themes and real tabs. There is a desk pet too.<br><br>
+      <a href="https://github.com/kaihuang1425/claude-aura"><b>Get it →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kaihuang1425/ladder"><img src="assets/proj-ladder.webp" alt="Ladder. A hint panel beside a LeetCode problem with five rungs of hints."></a>
+      <h3>Ladder</h3>
+      A coding coach for LeetCode and Codeforces. It gives five rungs of hints, so you get unstuck without being handed the answer.<br><br>
+      <a href="https://github.com/kaihuang1425/ladder"><b>Install it →</b></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>More things I’ve built</b></summary>
+  <br>
+
+- [Locus](https://locus-workspace-psi.vercel.app). A calm new tab that keeps your saved tabs.
+- [TeaStash](https://github.com/kaihuang1425/teastash). Tracks your tea, what you drink and what expires soon.
+- [Game Library Manager](https://github.com/kaihuang1425/Game-Library-Manager). Keeps a big Windows game folder tidy and finds broken shortcuts.
+- [Extract with Passwords Extended](https://github.com/kaihuang1425/extract-with-passwords-extended). Right-click to unzip archives that need one of many passwords.
+- [ForumForge](https://github.com/kaihuang1425/ForumForge). Makes messy old forum threads easy to read.
+- [Local Gallery Viewer](https://github.com/kaihuang1425/LocalGalleryViewer). Browse your photo and video folders in a browser. Nothing gets uploaded.
+- [Hoshii](https://github.com/kaihuang1425/Hoshii). A desktop gallery for huge media collections on external drives.
+- [BrewFluent](https://github.com/kaihuang1425/brewfluent). Practise sounding polite and clear in workplace English.
+
+</details>
+
+<br>
+
+## Community
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://linktr.ee/whimsi.ucl"><img src="assets/pidge.webp" width="88" alt="Pidge, a grey pigeon drawn in thick marker lines"></a>
+      <h3>Whimsi @ UCL</h3>
+      Bringing Whimsi, the home of fun tech, to UCL. Silly games and weird gadgets. No coding needed to join.<br><br>
+      <a href="https://linktr.ee/whimsi.ucl"><b>Join the WhatsApp →</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>HackBridge</h3>
+      College Ambassador for UCL. I help UCL students get to HackBridge in Cambridge.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>UCL AI Society</h3>
+      I built the committee’s planning platform. AgentVerse is where Trial Match won.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Say hi
+
+<p>
+  <a href="https://ikai-huang.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/i-kai-huang-832504216"><b>LinkedIn</b></a>
+</p>
