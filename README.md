@@ -124,7 +124,7 @@
     </td>
     <td width="33%" valign="top" align="center">
       <h3>HackBridge</h3>
-      College Ambassador for UCL. I help UCL students get to HackBridge in Cambridge.
+      College Ambassador for UCL.
     </td>
     <td width="33%" valign="top" align="center">
       <h3>UCL AI Society</h3>
