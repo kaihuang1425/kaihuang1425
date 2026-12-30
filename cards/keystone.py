@@ -20,8 +20,9 @@ for k, (word, col, docs) in enumerate(CASES):
     for j, dc in enumerate(docs):
         td = t0 + .75 + j * .4
         c.add(f'<path d="M280 250H{DX[j] + 80}" stroke="{dc}" stroke-width="12" class="{on(td)}{x}"/>' if j == 0 else f'<path d="M{DX[j - 1] + 80} 250H{DX[j] + 80}" stroke="{dc}" stroke-width="12" class="{on(td)}{x}"/>')
-    # the payment
-    c.add(f'<g class="{on(t0 + .05, "opacity:0;transform:translateY(70px) scale(.7)", .5, "opacity:1;transform:none")}{x}">', rect(70, 92, 400, 330, 34), coin(166, 194, 58),
+    # the payment; the first one slides in as the loop ends, so the card never opens empty
+    enter = c.anim([(0, 'opacity:1;transform:none'), (end, 'opacity:1;transform:none'), (end + .3, 'opacity:0;transform:none'), (12.1, 'opacity:0;transform:translateY(70px) scale(.7)'), (12.55, 'opacity:1;transform:none')], EASE, 'transform-box:fill-box;transform-origin:center') if k == 0 else on(t0 + .05, 'opacity:0;transform:translateY(70px) scale(.7)', .5, 'opacity:1;transform:none')
+    c.add(f'<g class="{enter}{x}">', rect(70, 92, 400, 330, 34), coin(166, 194, 58),
           rect(250, 158, 118, 28, 14, INK), rect(250, 206, 116, 20, 10, '#B9CCC8'), rect(108, 296, 320, 20, 10, '#D8E4E1'), rect(108, 338, 250, 20, 10, '#D8E4E1'),
           '<path d="M452 60L508 158Q512 168 500 168H404Q392 168 396 158Z" fill="#FDD663" stroke="#0F4F45" stroke-width="10" stroke-linejoin="round"/><path d="M452 96V128M452 146V147" stroke="#0B2F2A" stroke-width="12" stroke-linecap="round"/></g>')
     # the evidence

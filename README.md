@@ -1,7 +1,7 @@
 <a href="https://ikai-huang.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="I-Kai Huang. CS undergrad at UCL. I build things at hackathons. Twice in first place." src="assets/banner-light.svg" width="100%">
+    <img alt="I-Kai Huang. CS undergrad at UCL, London. I do hackathons and make tools. Two 1st places so far, 3rd at CIUK." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  I build things people can try in a minute.<br>
-  Lately that means AI agents for hard problems in health and finance. Also fun tech with friends at UCL.
+  Mostly hackathon projects (like clinical trial matching and reviewing flagged bank payments) and smaller things like a tea tracker, a fire evacuation sim, or a desk pet for Claude.<br>
+  I’m also helping bring Whimsi, a fun tech community for games and gadgets, to UCL.
 </p>
 
 <br>
