@@ -1,7 +1,7 @@
 <a href="https://ikai-huang.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="I-Kai Huang. CS undergrad at UCL, London. I do hackathons and make tools. Two 1st places so far, 3rd at CIUK." src="assets/banner-light.svg" width="100%">
+    <img alt="I-Kai Huang. CS undergrad at UCL, London. I do hackathons and make tools. Three 1st places so far. 2nd nationally in supercomputing." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -52,7 +52,7 @@
     </td>
     <td valign="middle">
       <h3>UCLuster Too</h3>
-      🥉 <b>3rd nationally</b><br>
+      🥈 <b>2nd nationally</b><br>
       <sub>CIUK Cluster Challenge 2026</sub>
       <p>A national supercomputing contest for student teams. Four of us from UCL made scientific code run faster and use less energy on real supercomputers.</p>
       <a href="https://ucluster-too-qualifier.vercel.app"><b>See our talk →</b></a>
