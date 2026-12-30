@@ -119,7 +119,7 @@
     <td width="33%" valign="top" align="center">
       <a href="https://linktr.ee/whimsi.ucl"><img src="assets/pidge.webp" width="88" alt="Pidge, a grey pigeon drawn in thick marker lines"></a>
       <h3>Whimsi @ UCL</h3>
-      Bringing Whimsi, the home of fun tech, to UCL. Silly games and weird gadgets. No coding needed to join.<br><br>
+      Bringing Whimsi, the home of fun tech, to UCL. Games and gadgets. No coding needed to join.<br><br>
       <a href="https://linktr.ee/whimsi.ucl"><b>Join the WhatsApp →</b></a>
     </td>
     <td width="33%" valign="top" align="center">
