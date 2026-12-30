@@ -24,7 +24,7 @@
 <table>
   <tr>
     <td width="46%" valign="middle">
-      <a href="https://trial-match-ebon.vercel.app/"><img src="assets/win-trialmatch.webp" alt="Trial Match landing page. 95% of patients are willing to join trials. Yet few ever hear about them."></a>
+      <a href="https://trial-match-ebon.vercel.app/"><img src="assets/win-trialmatch.svg" alt="Trial Match: A patient record is scanned; 3 of 12 trials light up as fits, and a research nurse checks each one."></a>
     </td>
     <td valign="middle">
       <h3>Trial Match</h3>
@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <td width="46%" valign="middle">
-      <a href="https://keystone-fincrime-app.vercel.app"><img src="assets/win-keystone.webp" alt="Keystone landing page. Open an alert. The decision and its evidence are already there."></a>
+      <a href="https://keystone-fincrime-app.vercel.app"><img src="assets/win-keystone.svg" alt="Keystone: Three payment alerts arrive in turn. Evidence documents appear beside each, then an analyst clicks a verdict: CLOSE, RFI, or ESCALATE."></a>
     </td>
     <td valign="middle">
       <h3>Keystone</h3>
@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <td width="46%" valign="middle">
-      <a href="https://ucluster-too-qualifier.vercel.app"><img src="assets/win-ciuk.webp" alt="UCLuster Too title slide. CIUK Cluster Challenge 2026."></a>
+      <a href="https://ucluster-too-qualifier.vercel.app"><img src="assets/win-ciuk.svg" alt="UCLuster Too: The same computation takes 93 seconds and 3 energy bolts on one node, versus 48 seconds and 5 bolts on four nodes."></a>
     </td>
     <td valign="middle">
       <h3>UCLuster Too</h3>
@@ -67,13 +67,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://open-campus-3d.vercel.app"><img src="assets/proj-opencampus.webp" alt="Open Campus loading screen. A map of UCL's Bloomsbury campus."></a>
+      <a href="https://open-campus-3d.vercel.app"><img src="assets/proj-opencampus.svg" alt="Open Campus: Jeremy Bentham crosses a map of UCL’s Bloomsbury campus, collecting stamps at the Portico, Japanese Garden, and Gordon Square."></a>
       <h3>Open Campus</h3>
       Walk UCL’s Bloomsbury campus in your browser. Jeremy Bentham shows you around.<br><br>
       <a href="https://open-campus-3d.vercel.app"><b>Take the tour →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://exitus-ochre.vercel.app"><img src="assets/proj-exitus.webp" alt="EXITUS landing page. 3 minutes or less to escape a house fire."></a>
+      <a href="https://exitus-ochre.vercel.app"><img src="assets/proj-exitus.svg" alt="EXITUS: On a manor floor plan with 144 people, all escape a kitchen fire; when the fire moves to the entrance hall, 115 escape."></a>
       <h3>EXITUS</h3>
       Drop in a floor plan and watch a fire evacuation play out. Move the fire or change a door, then run it again.<br><sub>Built for Kiroween 2026</sub><br><br>
       <a href="https://exitus-ochre.vercel.app/app.html"><b>Run a drill →</b></a>
@@ -81,13 +81,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kaihuang1425/claude-aura"><img src="assets/proj-aura.webp" alt="Claude Aura. The Claude website restyled with an ink-wash theme and real tabs."></a>
+      <a href="https://github.com/kaihuang1425/claude-aura"><img src="assets/proj-aura.svg" alt="Claude Aura: A chat window cycles through three themes, each with a different desk pet and open tab."></a>
       <h3>Claude Aura</h3>
       Turns the Claude website into your own workspace with themes and real tabs. There is a desk pet too.<br><br>
       <a href="https://github.com/kaihuang1425/claude-aura"><b>Get it →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kaihuang1425/ladder"><img src="assets/proj-ladder.webp" alt="Ladder. A hint panel beside a LeetCode problem with five rungs of hints."></a>
+      <a href="https://github.com/kaihuang1425/ladder"><img src="assets/proj-ladder.svg" alt="Ladder: A character climbs 3 of 5 hint rungs, gets the idea, and writes the code without using the last two."></a>
       <h3>Ladder</h3>
       A coding coach for LeetCode and Codeforces. It gives five rungs of hints, so you get unstuck without being handed the answer.<br><br>
       <a href="https://github.com/kaihuang1425/ladder"><b>Install it →</b></a>
