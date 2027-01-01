@@ -2,7 +2,7 @@
 Same problem, same 256 ranks. One node: 93 s and 91 kJ. Four nodes: 48 s and 149 kJ. Played 13 times faster than real; one bolt is 30 kJ.
 Blocks finish in the order an LU solve finishes them, so the grid speeds up towards the end."""
 from kit import *
-c = Card('win-ciuk', 'UCLuster Too: The same computation takes 93 seconds and 3 energy bolts on one node, versus 48 seconds and 5 bolts on four nodes.', '#1C1D22', 12)
+c = Card('win-ciuk', 'Time and energy for the same calculation on one node and four nodes', '#1C1D22', 12)
 SPEED, S = 93 / 7.0, .6
 num = Counter(c, 'n', 104, 400)
 c.defs.append('<path id="bolt" d="M8 -40L-24 8H-3L-9 40L25 -9H3Z"/>' + text('s', 0, 0, 62, 400, 'start', 0, 'id="sec"'))

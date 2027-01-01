@@ -1,142 +1,113 @@
 <a href="https://ikai-huang.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="I-Kai Huang. CS undergrad at UCL, London. I do hackathons and make tools. Three 1st places so far. 2nd nationally in supercomputing." src="assets/banner-light.svg" width="100%">
+    <img alt="I-Kai Huang. llama.cpp runtime on Arm Neoverse V2: 126 s to 43 s. libgit2 docs rebuild: doxinc vs Doxygen: 22.2 s to 4.4 s. Trials to review per patient: 16.7 to 1.6." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
-<p align="center">
-  <a href="#wins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-wins-dark.svg"><img alt="Wins" src="assets/nav-wins-light.svg" height="40"></picture></a>
-  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark.svg"><img alt="Projects" src="assets/nav-projects-light.svg" height="40"></picture></a>
-  <a href="#community"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-community-dark.svg"><img alt="Community" src="assets/nav-community-light.svg" height="40"></picture></a>
-  <a href="#say-hi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-say-hi-dark.svg"><img alt="Say hi" src="assets/nav-say-hi-light.svg" height="40"></picture></a>
-</p>
+# I-Kai (Eric) Huang
 
-<p align="center">
-  Mostly hackathon projects (like clinical trial matching and reviewing flagged bank payments) and smaller things like a tea tracker, a fire evacuation sim, or a desk pet for Claude.<br>
-  I’m also helping bring Whimsi, a fun tech community for games and gadgets, to UCL.
-</p>
+I’m a CS student at UCL and a 3x hackathon winner across Google DeepMind, Grok and hedge fund events, with £3k+ in prizes. I placed 2nd in the UK at the National Supercomputing Competition. As a content creator and ambassador, I achieved 100k+ impressions in under 24 hours after starting from scratch. I’m ex-military and an AI researcher at Nexus Labs, where I’m an Advanced Research Scholar working on hardware-aware AI agent harnesses to identify computational bottlenecks and optimise inference workloads.
 
-<br>
+[Portfolio](https://ikai-huang.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikaihuangcs)
 
-## Wins
+## Competition work
 
 <table>
   <tr>
     <td width="46%" valign="middle">
-      <a href="https://trial-match-ebon.vercel.app/"><img src="assets/win-trialmatch.svg" alt="Trial Match: A patient record is scanned; 3 of 12 trials light up as fits, and a research nurse checks each one."></a>
+      <a href="https://ucluster-too-qualifier.vercel.app"><img src="assets/win-ciuk.svg" alt="Time and energy for the same calculation on one node and four nodes"></a>
+    </td>
+    <td valign="middle">
+      <h3>National Supercomputing Competition (CIUK)</h3>
+      <p><b>2nd in the UK, 2026 · Winner of the OCF finals track · 3rd in the qualifiers</b></p>
+      <p>With James Loke, Bobby Ta and Ada Ge, I competed in the Student Cluster Challenge. We tuned HPL and HPCG benchmarks on Edinburgh’s Cirrus supercomputer, analysed performance on Durham’s DINE, and selected machine-learning models on UCL’s Condenser. In the finals, we repaired and ran a broken cluster.</p>
+      <p><a href="https://ucluster-too-qualifier.vercel.app"><b>Our talk</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="middle">
+      <a href="https://trial-match-ebon.vercel.app/app/"><img src="assets/win-trialmatch.svg" alt="A patient record checked against 12 clinical trials"></a>
     </td>
     <td valign="middle">
       <h3>Trial Match</h3>
-      🏆 <b>1st place, Biotech track</b><br>
-      <sub>AgentVerse 2026, UCL AI Society’s flagship hackathon</sub>
-      <p>Most patients would join a clinical trial. Few are ever asked. Trial Match reads a patient’s record and finds the trials they qualify for. A research nurse checks every match.</p>
-      <a href="https://trial-match-ebon.vercel.app/app/"><b>Try the demo →</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/kaihuang1425/trialmatch">See the code</a>
+      <p><b>1st place, Biotech track · AgentVerse 2026, UCL AI Society × Google DeepMind</b></p>
+      <p>A team-built prototype that reads patient records and checks the entry rules for recruiting clinical trials. It gives trial teams a ranked patient shortlist, marking each rule as met, not met or unknown and quoting the relevant line of the record. A research nurse checks every match. In offline tests with synthetic lung cancer trial data, it reduced the average number of trials to review per patient from 16.7 to 1.6.</p>
+      <p>Python, JavaScript, Gemini and MedGemma.</p>
+      <p><a href="https://trial-match-ebon.vercel.app/app/"><b>Demo</b></a> · <a href="https://github.com/kaihuang1425/trialmatch"><b>Code</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="46%" valign="middle">
-      <a href="https://keystone-fincrime-app.vercel.app"><img src="assets/win-keystone.svg" alt="Keystone: Three payment alerts arrive in turn. Evidence documents appear beside each, then an analyst clicks a verdict: CLOSE, RFI, or ESCALATE."></a>
+      <a href="https://keystone-fincrime-app.vercel.app"><img src="assets/win-keystone.svg" alt="Three payment alerts, each with a decision"></a>
     </td>
     <td valign="middle">
       <h3>Keystone</h3>
-      🏆 <b>1st place overall and 1st in Track 1</b><br>
-      <sub>Grok Bot Financial Crime Hackathon, London</sub>
-      <p>Banks flag thousands of payments as possible fraud. A person has to review every one. Keystone reads the case and proposes a decision with the evidence beside it. The analyst confirms it.</p>
-      <a href="https://keystone-fincrime-app.vercel.app"><b>Open the alert queue →</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/kaihuang1425/keystone-fincrime">See the code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%" valign="middle">
-      <a href="https://ucluster-too-qualifier.vercel.app"><img src="assets/win-ciuk.svg" alt="UCLuster Too: The same computation takes 93 seconds and 3 energy bolts on one node, versus 48 seconds and 5 bolts on four nodes."></a>
-    </td>
-    <td valign="middle">
-      <h3>UCLuster Too</h3>
-      🥈 <b>2nd nationally</b><br>
-      <sub>CIUK Cluster Challenge 2026</sub>
-      <p>A national supercomputing contest for student teams. Four of us from UCL made scientific code run faster and use less energy on real supercomputers.</p>
-      <a href="https://ucluster-too-qualifier.vercel.app"><b>See our talk →</b></a>
+      <p><b>1st place overall out of 50+ teams and 1st in Track 1 · Grok Bot Financial Crime Hackathon, London, November 2026</b></p>
+      <p>A Python system that reviews payments flagged by a bank’s money-laundering monitoring system. For each case, it recommends escalation, closure or a named document request, with supporting evidence. It closes a case only when a document on file explains every alert. It processes 1,000 cases in seconds on a laptop.</p>
+      <p><a href="https://keystone-fincrime-app.vercel.app"><b>Demo</b></a> · <a href="https://github.com/kaihuang1425/keystone-fincrime"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
 
-<br>
+At the November 2026 **Everesteer Hedge Fund Hackathon**, my team won 1st overall with an AI-driven market forecasting system. At **National Tsing Hua University’s 2026 HPC and AI Camp**, I received the Best Individual Award.
 
 ## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://open-campus-3d.vercel.app"><img src="assets/proj-opencampus.svg" alt="Open Campus: Jeremy Bentham crosses a map of UCL’s Bloomsbury campus, collecting stamps at the Portico, Japanese Garden, and Gordon Square."></a>
+      <a href="https://open-campus-3d.vercel.app"><img src="assets/proj-opencampus.svg" alt="Open Campus preview"></a>
       <h3>Open Campus</h3>
-      Walk UCL’s Bloomsbury campus in your browser. Jeremy Bentham shows you around.<br><br>
-      <a href="https://open-campus-3d.vercel.app"><b>Take the tour →</b></a>
+      <p>An unofficial 3D recreation of UCL’s Bloomsbury campus for applicants who cannot visit in person. Explore the streets and four building interiors in a browser, collect stamps at 16 stops, or use it on a phone.</p>
+      <p><a href="https://open-campus-3d.vercel.app"><b>Explore Open Campus</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://exitus-ochre.vercel.app"><img src="assets/proj-exitus.svg" alt="EXITUS: On a manor floor plan with 144 people, all escape a kitchen fire; when the fire moves to the entrance hall, 115 escape."></a>
+      <a href="https://exitus-ochre.vercel.app/app.html"><img src="assets/proj-exitus.svg" alt="EXITUS preview"></a>
       <h3>EXITUS</h3>
-      Drop in a floor plan and watch a fire evacuation play out. Move the fire or change a door, then run it again.<br><sub>Built for Kiroween 2026</sub><br><br>
-      <a href="https://exitus-ochre.vercel.app/app.html"><b>Run a drill →</b></a>
+      <p>A browser-based fire evacuation simulator. Upload a floor plan as an image or PDF, let it identify rooms, doors and exits, then start a fire to see who gets out and where people get stuck. The floor plan stays in your browser. Built for Kiroween 2026.</p>
+      <p><a href="https://exitus-ochre.vercel.app/app.html"><b>Try EXITUS</b></a> · <a href="https://github.com/kaihuang1425/exitus"><b>Code</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kaihuang1425/claude-aura"><img src="assets/proj-aura.svg" alt="Claude Aura: A chat window cycles through three themes, each with a different desk pet and open tab."></a>
+      <a href="https://github.com/kaihuang1425/claude-aura"><img src="assets/proj-aura.svg" alt="Claude Aura preview"></a>
       <h3>Claude Aura</h3>
-      Turns the Claude website into your own workspace with themes and real tabs. There is a desk pet too.<br><br>
-      <a href="https://github.com/kaihuang1425/claude-aura"><b>Get it →</b></a>
+      <p>A Windows app for using the Claude website with eight themes, tabs, a past-session dashboard and a desktop pet.</p>
+      <p><a href="https://github.com/kaihuang1425/claude-aura"><b>Code</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kaihuang1425/ladder"><img src="assets/proj-ladder.svg" alt="Ladder: A character climbs 3 of 5 hint rungs, gets the idea, and writes the code without using the last two."></a>
+      <a href="https://github.com/kaihuang1425/ladder"><img src="assets/proj-ladder.svg" alt="Ladder preview"></a>
       <h3>Ladder</h3>
-      A coding coach for LeetCode and Codeforces. It gives five rungs of hints, so you get unstuck without being handed the answer.<br><br>
-      <a href="https://github.com/kaihuang1425/ladder"><b>Install it →</b></a>
+      <p>A Chrome extension for LeetCode, Codeforces and AtCoder. It offers five levels of help, from explaining the question through to a full solution, using your own AI key.</p>
+      <p><a href="https://github.com/kaihuang1425/ladder"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
 
-<details>
-  <summary><b>More things I’ve built</b></summary>
-  <br>
+### Other software
 
-- [Locus](https://locus-workspace-psi.vercel.app). A calm new tab that keeps your saved tabs.
-- [TeaStash](https://github.com/kaihuang1425/teastash). Tracks your tea, what you drink and what expires soon.
-- [Game Library Manager](https://github.com/kaihuang1425/Game-Library-Manager). Keeps a big Windows game folder tidy and finds broken shortcuts.
-- [Extract with Passwords Extended](https://github.com/kaihuang1425/extract-with-passwords-extended). Right-click to unzip archives that need one of many passwords.
-- [ForumForge](https://github.com/kaihuang1425/ForumForge). Makes messy old forum threads easy to read.
-- [Local Gallery Viewer](https://github.com/kaihuang1425/LocalGalleryViewer). Browse your photo and video folders in a browser. Nothing gets uploaded.
-- [Hoshii](https://github.com/kaihuang1425/Hoshii). A desktop gallery for huge media collections on external drives.
-- [BrewFluent](https://github.com/kaihuang1425/brewfluent). Practise sounding polite and clear in workplace English.
+| Project | What it does |
+| --- | --- |
+| [doxinc](https://github.com/kaihuang1425/doxinc) | A Rust command-line tool that rebuilds Doxygen XML for C headers in about a third of a second after an edit. |
+| [Locus](https://locus-workspace-psi.vercel.app) | An early-alpha new tab page for Chrome and Edge that saves tabs with notes, to-dos and reminders in the browser, without an account. It is not yet in the Chrome Web Store. |
+| [TeaStash](https://github.com/kaihuang1425/teastash) | A web app for logging drinks with their caffeine, sugar and cost, then viewing weekly, monthly and yearly totals. |
+| [Game Library Manager](https://github.com/kaihuang1425/Game-Library-Manager) | A Windows app that catalogues a folder of game shortcuts, checks for updates and flags broken shortcuts. |
+| [Extract with Passwords Extended](https://github.com/kaihuang1425/extract-with-passwords-extended) | A Windows right-click option that tries a list of passwords on ZIP, RAR and 7z archives and extracts them. |
+| [ForumForge](https://github.com/kaihuang1425/ForumForge) | An unreleased browser extension that displays forum threads in a side panel, marks new posts and saves posts and notes on your device. |
+| [Local Gallery Viewer](https://github.com/kaihuang1425/LocalGalleryViewer) | A web page that opens a local folder as a photo and video gallery without uploading its contents. |
+| [Hoshii](https://github.com/kaihuang1425/Hoshii) | A desktop gallery for large image and video collections on external drives that retains each drive’s library when disconnected. |
+| [BrewFluent](https://github.com/kaihuang1425/brewfluent) | A web app prototype for practising the tone of workplace English through rewriting drills and role-play. |
 
-</details>
+## Open source
 
-<br>
+| Project | Merged fix |
+| --- | --- |
+| [radare2](https://github.com/radareorg/radare2/pull/28086) | Fixed MSP430 disassembly of add-with-carry instructions with memory operands. |
+| [GRASS](https://github.com/OSGeo/grass/pull/8598) | Removed a sort when there is nothing to sort. |
 
 ## Community
 
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      <a href="https://linktr.ee/whimsi.ucl"><img src="assets/pidge.webp" width="88" alt="Pidge, a grey pigeon drawn in thick marker lines"></a>
-      <h3>Whimsi @ UCL</h3>
-      Bringing Whimsi, the home of fun tech, to UCL. Games and gadgets. No coding needed to join.<br><br>
-      <a href="https://linktr.ee/whimsi.ucl"><b>Join the WhatsApp →</b></a>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>HackBridge</h3>
-      College Ambassador for UCL.
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>UCL AI Society</h3>
-      I built the committee’s planning platform. AgentVerse is where Trial Match won.
-    </td>
-  </tr>
-</table>
+<img align="left" src="assets/pidge.webp" width="72" alt="">
 
-<br>
-
-## Say hi
-
-<p>
-  <a href="https://ikai-huang.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/i-kai-huang-832504216"><b>LinkedIn</b></a>
-</p>
+I launched [Whimsi UCL](https://linktr.ee/whimsi.ucl), a community for making games and gadgets without needing to code. On UCL AI Society’s Development & Content subcommittee, I built the committee’s planning platform. I’m a college ambassador for Hackbridge at UCL, a campus ambassador for Clay, and an ambassador for Thinking About Thinking.
