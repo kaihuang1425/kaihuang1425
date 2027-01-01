@@ -7,7 +7,7 @@
 
 # I-Kai (Eric) Huang
 
-I’m a CS student at UCL and a 3x hackathon winner across Google DeepMind, Grok and hedge fund events, with £3k+ in prizes. I placed 2nd in the UK at the National Supercomputing Competition. As a content creator and ambassador, I achieved 100k+ impressions in under 24 hours after starting from scratch. I’m ex-military and an AI researcher at Nexus Labs, where I’m an Advanced Research Scholar working on hardware-aware AI agent harnesses to identify computational bottlenecks and optimise inference workloads.
+I’m a CS student at UCL and a 3x hackathon winner across Google DeepMind, Grok and hedge fund hackathons, with £3k+ in prizes. I placed 2nd in the UK at the National Supercomputing Competition. As a content creator and ambassador, I achieved 100k+ impressions in under 24 hours after starting from scratch. I’m ex-military and an AI researcher at Nexus Labs, where I’m an Advanced Research Scholar working on hardware-aware AI agent harnesses to identify computational bottlenecks and optimise inference workloads.
 
 [Portfolio](https://ikai-huang.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikaihuangcs)
 
